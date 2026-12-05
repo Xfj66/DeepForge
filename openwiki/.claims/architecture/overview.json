@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:db8dd7f2c0a4adcc820880ccbb22553449c1f04dc9c6c1579cfc9621f6982c33",
+  "claims": [
+    {
+      "id": "claim_5ef39897fd084ab1ab8be36de0d9b51e",
+      "statement": "This independently versioned Python monorepo separates the reusable Deep Agents SDK from the ACP protocol bridge, dcode terminal product, Talon experimental local host, eval suite, and optional partner integrations; published dependency metadata and optional extras define downstream contracts, while `uv` source mappings only wire sibling checkouts for development.",
+      "evidence": [
+        {
+          "resource": "repo://libs/ARCHITECTURE.md",
+          "version": "repo-file-v1:sha256:a2657562c0c28a61c0b8c1ff335b29c714b31f601558d92abcfc8977a987bb2c"
+        },
+        {
+          "resource": "repo://libs/acp/pyproject.toml",
+          "version": "repo-file-v1:sha256:0ae0847114f688244e887ad74297731a9d013da5a7da7535f671e8e3846b5af0"
+        },
+        {
+          "resource": "repo://libs/code/pyproject.toml",
+          "version": "repo-file-v1:sha256:a0888cec88811c5582248c7e1a1c0925a541ea566bc02dd849260b301bd66faa"
+        },
+        {
+          "resource": "repo://libs/deepagents/pyproject.toml",
+          "version": "repo-file-v1:sha256:90be34c81d0a375fde85e9195537d2b0a694ffc734c56d4b8b37b15f8e5fe618"
+        },
+        {
+          "resource": "repo://libs/evals/pyproject.toml",
+          "version": "repo-file-v1:sha256:f0674e3d071ce5f1dc8b60b63d87f971a4b87a67b31a74b35391cc175ca56c13"
+        },
+        {
+          "resource": "repo://libs/talon/pyproject.toml",
+          "version": "repo-file-v1:sha256:711bcec679ac74dbd7330960a87819fd17cce23d0aa23ae9107016c45166e67a"
+        }
+      ]
+    },
+    {
+      "id": "claim_e0fb494d53cb488b92502cbb34dd77b6",
+      "statement": "The five partner distributions support Python >=3.11,<4.0, depend on deepagents >=0.7.44,<0.8.0, and use editable SDK sibling mappings during checkout development.",
+      "evidence": [
+        {
+          "resource": "repo://libs/partners/daytona/pyproject.toml",
+          "version": "repo-file-v1:sha256:65101c41fc70d4ba12500c9c4ece1d94f15caefe9bd65abe0dd913cfff60b7fb"
+        },
+        {
+          "resource": "repo://libs/partners/modal/pyproject.toml",
+          "version": "repo-file-v1:sha256:293b6a5b500649f7280aeff4bb3412e7f47de8ef5ef19877c0281c05311010b0"
+        },
+        {
+          "resource": "repo://libs/partners/quickjs/pyproject.toml",
+          "version": "repo-file-v1:sha256:f2b8a6c0ac58bf1874911819e12bdc0437ea0bc4a26afb621916bca5418ac63c"
+        },
+        {
+          "resource": "repo://libs/partners/runloop/pyproject.toml",
+          "version": "repo-file-v1:sha256:235372edb953abbf8de13742c4fa82940c0a0797ca06929ce33f20ab2f419c86"
+        },
+        {
+          "resource": "repo://libs/partners/vercel/pyproject.toml",
+          "version": "repo-file-v1:sha256:47b0901548dcc1091da5da8a3f335e699b4f49fc1f70a5f48cd7ac84ff1b071f"
+        }
+      ]
+    },
+    {
+      "id": "claim_54b8fd1c3306453da98f7935943445f9",
+      "statement": "Dcode publishes an exact deepagents==0.7.44 compatibility pin alongside ACP >=0.1.0,<1.0.0 and QuickJS >=0.4.0,<0.5.0; Talon publishes lower-bound SDK and dcode requirements of >=0.7.44 and >=0.2.16,<1.0.0 while resolving both sibling packages editable in a checkout.",
+      "evidence": [
+        {
+          "resource": "repo://libs/code/pyproject.toml",
+          "version": "repo-file-v1:sha256:a0888cec88811c5582248c7e1a1c0925a541ea566bc02dd849260b301bd66faa"
+        },
+        {
+          "resource": "repo://libs/talon/pyproject.toml",
+          "version": "repo-file-v1:sha256:711bcec679ac74dbd7330960a87819fd17cce23d0aa23ae9107016c45166e67a"
+        }
+      ]
+    },
+    {
+      "id": "claim_30cc6746fd0e4789b7d91bc14186c6ba",
+      "statement": "The Talon CLI creates its environment-derived configuration and assistant state before host startup, then selects requested or enabled channel adapters; `--once` starts and stops that same host, while `mcp` and `pairing` are separate management subcommands.",
+      "evidence": [
+        {
+          "resource": "repo://libs/talon/deepagents_talon/__main__.py",
+          "version": "repo-file-v1:sha256:47122f02c3ab3d88a310ee9d0e50a8b0012e63e851b5755a15aafd371fe783f2"
+        },
+        {
+          "resource": "repo://libs/talon/deepagents_talon/config.py",
+          "version": "repo-file-v1:sha256:0638a1793f2d8cdc7ee2ccdf664fa7e0e2fb0bae8227d9172be520e842919056"
+        }
+      ]
+    },
+    {
+      "id": "claim_1bb26b2027ec44609adfa85da405ce6e",
+      "statement": "Without `DEEPAGENTS_TALON_MODEL` or `AGENT_MODEL`, Talon uses `EchoAgentRuntime`; with a model it opens the sandbox, independent checkpoint and history contexts, wraps the checkpointer for conversation history, loads MCP tools, and builds `DeepAgentRuntime`.",
+      "evidence": [
+        {
+          "resource": "repo://libs/talon/README.md",
+          "version": "repo-file-v1:sha256:7aeb3fdaf3be706e6c217c2440c9892707e05b0da56c6b47131defc61ff2de77"
+        },
+        {
+          "resource": "repo://libs/talon/deepagents_talon/__main__.py",
+          "version": "repo-file-v1:sha256:47122f02c3ab3d88a310ee9d0e50a8b0012e63e851b5755a15aafd371fe783f2"
+        }
+      ]
+    },
+    {
+      "id": "claim_45a85d0605f44631b7c8d06734a762bc",
+      "statement": "Talon is an experimental single-event-loop local host rather than a multi-tenant boundary: sandboxing shifts shell and filesystem work but leaves MCP, web, and channel-media work on the host, and sandbox startup failure exits rather than falling back to host execution.",
+      "evidence": [
+        {
+          "resource": "repo://libs/talon/README.md",
+          "version": "repo-file-v1:sha256:7aeb3fdaf3be706e6c217c2440c9892707e05b0da56c6b47131defc61ff2de77"
+        }
+      ]
+    },
+    {
+      "id": "claim_37442dac3f6c45fca7296c3dbf6cdbf5",
+      "statement": "At startup, `DeepAgentRuntime` resolves subagents and an assistant-local approval snapshot, then builds one Deep Agents graph that composes Talon's backend, model and progress middleware, approval interrupts, dcode hooks, delegation, optional summarization, memory, skills, MCP middleware, and its checkpointer; the active approval snapshot remains fixed for the invocation.",
+      "evidence": [
+        {
+          "resource": "repo://libs/talon/deepagents_talon/runtime.py",
+          "version": "repo-file-v1:sha256:96ea456e40ad7439e3bbb10868387a169dd6b4834979ce974b4e903b23ee245e"
+        },
+        {
+          "resource": "repo://libs/talon/deepagents_talon/tool_approvals.py",
+          "version": "repo-file-v1:sha256:d88f6d4628c585c06c2415b966df13ccb10d370a5ca46252ad5bcb5b515a1678"
+        }
+      ]
+    },
+    {
+      "id": "claim_d3ccc85a29444d679952046dde1df445",
+      "statement": "Talon selects independent checkpoint and history storage. `ConversationSaver` writes the underlying checkpoint before archive revisions, so an archive failure can be repaired by retry but the two stores are not transactional; history storage namespaces archives by assistant and accepts trusted entry-point backends when no built-in scheme applies.",
+      "evidence": [
+        {
+          "resource": "repo://libs/talon/deepagents_talon/history/backends.py",
+          "version": "repo-file-v1:sha256:927b34b0740bad2c1c3a1fe3aed2dd9da5b32ade260f3035722da64224fbedc4"
+        },
+        {
+          "resource": "repo://libs/talon/deepagents_talon/history/checkpoints.py",
+          "version": "repo-file-v1:sha256:2bb397bab8c65f8796353f0426dd992daa50f3d797353d98e7a49cdb19938ca9"
+        }
+      ]
+    },
+    {
+      "id": "claim_1ed097fe8d8a42e6a75af090e43866e2",
+      "statement": "Talon's optional extras provide semantic-history adapters, remote checkpoint persistence, OpenShell, and mutually exclusive `media` and `media-cpu` variants; on Linux the CPU variant selects the explicit PyTorch CPU index for torch packages.",
+      "evidence": [
+        {
+          "resource": "repo://libs/talon/pyproject.toml",
+          "version": "repo-file-v1:sha256:711bcec679ac74dbd7330960a87819fd17cce23d0aa23ae9107016c45166e67a"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.4.2",
+    "at": "2026-12-03T08:05:09.116Z"
+  }
+}

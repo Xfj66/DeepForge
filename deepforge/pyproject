@@ -1,0 +1,22 @@
+[project]
+name = "deepforge"
+version = "0.1.0"
+description = "DeepForge: Multi-agent orchestration & governance harness built on DeepAgents"
+requires-python = ">=3.11"
+dependencies = [
+    "deepagents",
+    "langgraph",
+    "langchain-core",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.uv.sources]
+deepagents = { path = "../libs/deepagents", editable = true }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

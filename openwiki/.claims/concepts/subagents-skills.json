@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:7e4b17ba0242ccba47e51cca2eb26765da191e38cfb3a2f68414a577d30f8ff5",
+  "claims": [
+    {
+      "id": "claim_d9a256edfe23429a8486399beaaa4935",
+      "statement": "Talon applies changed local or remote role definitions only after explicit reload and on a subsequent turn; an in-flight turn continues on its original graph, and failed parsing or compilation leaves the previously active configuration available.",
+      "evidence": [
+        {
+          "resource": "repo://libs/talon/tests/unit_tests/test_subagent_reload.py#L52-L163",
+          "version": "repo-lines-v1:sha256:d96e0a1e347dc1f0b6e709c535fd00838feea3969f7c2b40b09849f6d1000f55:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEyLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIyZmYyNjQ5YzYzODMzMjA3MTY2ZTQzNDAwZDIzYTQ1NDRkNWRiNGU0MzkwMjJmOGNkZjQxYzdiMjU3N2VhZDFlIiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI1MjVhNjI0ZTkyN2MwOGEwZDc1N2U3MGM0NGUyMTU2N2QwZTRlYjZjZjYwODFiYjU1N2UzODE4ZDVlYjQzOGYyIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI3NTlmMWRkOWVmYWYzNjYwYzA4YWRkZmU1YTQ5ZmRiOTJlODFhODgzNGI4Nzk1ZGUwYjBlNzRmMWZmZDI1ZGIyIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiIyNjMyOTVhNGU1NmYwNjIxODNjYzk3NjBhMzk4YjUyNDE4YTM1M2M2ZGZmY2U2OTY1YmIzOTY3ZDZlMDZjMWRmIn0"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.4.2",
+    "at": "2026-12-03T08:05:09.116Z"
+  }
+}
