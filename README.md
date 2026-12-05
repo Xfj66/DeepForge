@@ -23,8 +23,6 @@ A single long-context agent degrades on engineering tasks for three structural r
 
 DeepForge addresses each one with a dedicated module.
 
-![Four DeepForge modules](./deepforge/docs/assets/four-modules.png)
-
 ---
 
 ## The Four Added Modules
@@ -150,8 +148,6 @@ Ablation (`python -m evals.runner`):
 Two effects are visible. Context isolation cuts peak main-context load to roughly a fifth of the single-agent baseline
 (1981 → 429 tokens), and the deterministic verifier plus governance layer converts the remaining failures into passes —
 repair rate and unsafe-operation block rate both move from partly ineffective to complete.
-
-![Evaluation design](./deepforge/docs/assets/evaluation-design.png)
 
 ---
 
